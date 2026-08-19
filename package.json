@@ -1,0 +1,13 @@
+{
+  "name": "knip-enum-element-access-repro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "knip": "knip"
+  },
+  "devDependencies": {
+    "knip": "6.32.2",
+    "typescript": "7.0.2"
+  }
+}
